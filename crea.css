@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cuprum:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gabriela&display=swap');
+ul {
+/* border: 1px solid teal; */
+list-style: none;
+display: flex;
+width: fit-content;
+margin: 40px auto;
+padding-inline-start: 0; /* Удалить
+отступ слева (найти это свойство в режиме
+DevMode). Это стиль браузера (стандартная
+таблица стилей, используемая браузером)
+ */
+}
+a {
+padding: 18px;
+background-color: dimgray ;
+margin: 3px;
+border-radius: 25px;
+color: rgb(218, 218, 218);
+letter-spacing: .05em;
+text-decoration: none;
+transition: .3s;
+  font-family: "Comic Relief", system-ui;
+  font-weight: 700;
+  font-style: normal;
+}
+a:hover {
+background-color:  rgb(49, 49, 49);
+}
+#onthis:hover{background-color: black;}
+h1{ font-family: "Cuprum", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal; color: aliceblue;}
+  div{transition: .4s;border: 2px ridge black; height: fit-content;width:1893px;font-size: 25px;color: mintcream; background-color: rgba(169, 169, 169, 0);}
+  div{font-family: "Gabriela", serif;
+  font-weight: 400;
+  font-style: normal; }
+  div:hover{background-color: rgba(169, 169, 169, 0.425);}
+  #scen1:hover{color: grey;}
+   #scen2:hover{color: grey;}
+  html{scroll-behavior: smooth;}
+  img{width: 200px; border: 2px solid grey;float: left; margin: 10px;}
